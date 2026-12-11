@@ -36,6 +36,9 @@ print("email" in estudiant)  # Comprova si "email" existeix
 # Exercici 5: Recórrer un diccionari
 # Recorre el diccionari amb un bucle for i items() i imprimeix cada parella com "clau: valor".
 
+for clau, valor in estudiant.items():
+    print(f"{clau}: {valor}")
+
 # Exercici 6: Comptar paraules
 # Donada la llista de paraules:
 # paraules = ["sol", "lluna", "sol", "estrella", "lluna", "sol"]
