@@ -11,7 +11,7 @@
 # Entrades i sortides esperades: 0 → 0, 1.2 → 1200.0, -0.5 → -500.0.
 # El valor negatiu representa una tensió amb polaritat inversa.
 # Executa el fitxer i imprimeix "Exercici 1 superat" si totes passen.
-# TODO: funció i tres comprovacions.
+# TODO: funció i tres comprovacions. a
 
 # Exercici 2 - Bàsic - Comportament d'un sensor
 # Crea TestSensor, derivada de unittest.TestCase, amb quatre mètodes test_.

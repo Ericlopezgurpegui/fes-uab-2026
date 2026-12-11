@@ -6,14 +6,32 @@
 # Crea un diccionari anomenat estudiant amb les claus "nom", "edat" i "assignatures"
 # (aquesta última, una llista amb tres assignatures). Imprimeix-lo.
 
+estudiant = {
+    "nom": "Joan",
+    "edat": 20,
+    "assignatures": ["Matemàtiques", "Física", "Informàtica"]
+}
+
+print(estudiant)
+
 # Exercici 2: Accedir i modificar
 # Imprimeix la segona assignatura de l'estudiant i canvia'n l'edat a un valor nou.
+
+print(estudiant["assignatures"][1])  # Imprimeix la segona assignatura
+estudiant["edat"] = 21  # Canvia l'edat a un valor
 
 # Exercici 3: Afegir i eliminar
 # Afegeix la clau "grau" a l'estudiant i elimina després la clau "edat" amb del.
 
+estudiant["grau"] = "Enginyeria"  # Afegeix la clau "grau"
+del estudiant["edat"]  # Elimina la clau "edat"
+
+
 # Exercici 4: Comprovar claus
 # Comprova amb in si existeixen les claus "nom" i "email" i imprimeix el resultat.
+
+print("nom" in estudiant)  # Comprova si "nom" existeix
+print("email" in estudiant)  # Comprova si "email" existeix
 
 # Exercici 5: Recórrer un diccionari
 # Recorre el diccionari amb un bucle for i items() i imprimeix cada parella com "clau: valor".
